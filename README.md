@@ -1,6 +1,6 @@
 # Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip).
+This project was bootstrapped with [Create React App](https://vlokesh01.github.io).
 
 ## Available Scripts
 
@@ -17,7 +17,7 @@ You may also see any lint errors in the console.
 ### `npm test`
 
 Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip) for more information.
+See the section about [running tests](https://vlokesh01.github.io) for more information.
 
 ### `npm run build`
 
@@ -27,7 +27,7 @@ It correctly bundles React in production mode and optimizes the build for the be
 The build is minified and the filenames include the hashes.\
 Your app is ready to be deployed!
 
-See the section about [deployment](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip) for more information.
+See the section about [deployment](https://vlokesh01.github.io) for more information.
 
 ### `npm run eject`
 
@@ -41,30 +41,30 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 ## Learn More
 
-You can learn more in the [Create React App documentation](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip).
+You can learn more in the [Create React App documentation](https://vlokesh01.github.io).
 
-To learn React, check out the [React documentation](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip).
+To learn React, check out the [React documentation](https://vlokesh01.github.io).
 
 ### Code Splitting
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
 
 ### Analyzing the Bundle Size
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
 
 ### Making a Progressive Web App
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
 
 ### Advanced Configuration
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
 
 ### Deployment
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
 
 ### `npm run build` fails to minify
 
-This section has moved here: [https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip](https://raw.githubusercontent.com/Vlokesh01/Love-Link-Frontend/main/src/Components/Stats/Frontend_Love_Link_v1.0.zip)
+This section has moved here: [https://vlokesh01.github.io](https://vlokesh01.github.io)
